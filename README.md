@@ -20,7 +20,7 @@ measures how much each method makes the model forget.
 
 - **The base model knew the facts but not the format.** It got 89% of fields right, yet failed every strict check
   because it wrapped each answer in a ```` ```json ```` fence.
-- **LoRA matched FFT on the task and generalised better**, at half the peak GPU memory and 1/57th of the saved size.
+- **LoRA matched FFT on the task and generalised better**, at half the peak GPU memory and about 1/56th of the saved size.
 - **Every tuned-model failure came from one unseen template** (`date | city | customer | item xN | #id`): wrong
   quantities, and customer and city swapped.
 - **Learning rate is the risk, not the method.** With only the LoRA learning rate changed: 2e-5 kept 87% of general
