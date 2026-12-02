@@ -1,0 +1,5 @@
+REFERENCE_ANSWERS.md
+MY_RESULTS_AND_DRAFTS.md
+__pycache__/
+.ipynb_checkpoints/
+results.json
